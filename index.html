@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대학 행정 홍보처 랜딩페이지</title>
+    <!-- Tailwind CSS CDN 로드 (모던하고 신속한 스타일링용) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans KR -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-slate-50/50 text-slate-800 min-h-screen flex flex-col antialiased">
+
+    <!-- 상단 헤더 및 메뉴바 (Navigation) -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 h-24 flex items-center justify-between">
+            <!-- 로고 및 부서명 -->
+            <a href="#" class="flex items-center gap-4 group">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xs font-bold text-blue-600 tracking-widest uppercase">UNIVERSITY</span>
+                    <span class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">대외협력처 소통홍보팀</span>
+                </div>
+            </a>
+
+            <!-- 메뉴바 (데스크톱) -->
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="#welcome" class="text-base font-semibold text-slate-600 hover:text-blue-600 transition-colors">홈</a>
+                <a href="#services" class="text-base font-semibold text-slate-600 hover:text-blue-600 transition-colors">주요 안내</a>
+                <a href="#contact" class="text-base font-semibold text-slate-600 hover:text-blue-600 transition-colors">부서 문의</a>
+            </nav>
+
+            <!-- 간편 연락처 버튼 -->
+            <div class="hidden lg:flex items-center">
+                <a href="tel:02-1234-5678" class="text-sm font-bold text-slate-500 hover:text-slate-800 bg-slate-100 hover:bg-slate-200 px-4 py-2.5 rounded-full transition-all">
+                    📞 행정실: 02-1234-5678
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- (워밍업) 밝고 화사하게 환영하는 히어로 섹션 -->
+    <section id="welcome" class="relative overflow-hidden bg-gradient-to-tr from-blue-50/70 via-sky-50/50 to-white py-24 sm:py-32 lg:py-40 border-b border-blue-100/50">
+        <!-- 배경 장식 요소 -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-full pointer-events-none">
+            <div class="absolute top-12 left-10 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-2xl opacity-20 animate-pulse"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-sky-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse delay-1000"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-sm font-semibold mb-8 animate-bounce">
+                ✨ 대학의 빛나는 미래를 함께 디자인합니다
+            </span>
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-slate-900 tracking-tight leading-tight mb-8">
+                안녕하세요! <br class="sm:hidden"> 반갑습니다. 👋
+            </h1>
+            <p class="text-xl sm:text-2xl text-slate-600 font-normal leading-relaxed max-w-3xl mx-auto mb-12">
+                우리는 대학과 사회를 연결하는 소통의 다리입니다.<br class="hidden sm:inline"> 
+                정확한 정보 제공과 투명한 행정으로 대학 구성원 모두에게 가장 신뢰받는 동반자가 되겠습니다.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/35 transition-all transform hover:-translate-y-0.5">
+                    핵심 사업 알아보기
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-lg font-semibold rounded-xl transition-all shadow-sm">
+                    상담 신청하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- (만들기) 주요 안내 3가지 카드 섹션 -->
+    <section id="services" class="py-24 sm:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+            
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-4xl font-extrabold text-slate-900 tracking-tight mb-6">소통홍보팀이 제공하는 3대 핵심 서비스</h2>
+                <p class="text-lg text-slate-600">체계적인 시스템과 전문 지식을 갖춘 홍보 행정팀이 학내 유익한 소식들을 빠르고 투명하게 전달해 드립니다.</p>
+            </div>
+
+            <!-- 카드 레이아웃 (더 넓게 배치, 부드러운 입체 그림자 추가) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                
+                <!-- 카드 1 -->
+                <div class="group bg-slate-50/50 hover:bg-white p-8 lg:p-10 rounded-2xl border border-slate-100 hover:border-blue-100 transition-all duration-300 shadow-[0_10px_30px_rgba(15,23,42,0.02)] hover:shadow-[0_20px_40px_rgba(37,99,235,0.06)] hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4 tracking-tight">통합 언론 보도</h3>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        대학 내부의 차별화된 학문적 성과와 감동적인 스토리들을 엄선하여 신뢰성 있는 언론 매체를 통해 대중에게 널리 보도합니다.
+                    </p>
+                </div>
+
+                <!-- 카드 2 -->
+                <div class="group bg-slate-50/50 hover:bg-white p-8 lg:p-10 rounded-2xl border border-slate-100 hover:border-blue-100 transition-all duration-300 shadow-[0_10px_30px_rgba(15,23,42,0.02)] hover:shadow-[0_20px_40px_rgba(37,99,235,0.06)] hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4 tracking-tight">다채널 소통 전략</h3>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        유튜브, 인스타그램, 뉴스레터 등 디지털 홍보 창구를 활용하여 재학생, 동문 및 대중과 직접적이고 활발한 쌍방향 소통 채널을 유지합니다.
+                    </p>
+                </div>
+
+                <!-- 카드 3 -->
+                <div class="group bg-slate-50/50 hover:bg-white p-8 lg:p-10 rounded-2xl border border-slate-100 hover:border-blue-100 transition-all duration-300 shadow-[0_10px_30px_rgba(15,23,42,0.02)] hover:shadow-[0_20px_40px_rgba(37,99,235,0.06)] hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-4 tracking-tight">학내 홍보 협력 네트워크</h3>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        단과대학 및 행정부서들과의 긴밀한 상시 제휴 채널을 운영하여, 각종 이벤트나 학술 행사의 성과를 최적화하고 공통의 시너지를 창출합니다.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- (만들기) 하단 큼직한 문의하기 버튼 영역 -->
+    <section id="contact" class="bg-gradient-to-br from-blue-900 via-blue-950 to-slate-950 text-white py-24 sm:py-32 relative overflow-hidden">
+        <!-- 백그라운드 디자인 패턴 -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="relative max-w-5xl mx-auto px-6 sm:px-8 text-center">
+            <div class="inline-flex p-3 bg-blue-500/20 rounded-2xl border border-blue-500/30 mb-8">
+                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+            </div>
+            <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-6">홍보 협력이나 제보를 기다립니다</h2>
+            <p class="text-lg sm:text-xl text-blue-200 font-light max-w-2xl mx-auto mb-12 leading-relaxed">
+                대학 발전 성과, 뛰어난 연구 주제, 학생 미담 사례 등 널리 알리고 싶은 대학의 이야기가 있다면 언제든 소통홍보팀의 문을 두드려 주세요.
+            </p>
+
+            <!-- 인터랙티브 클릭 트리거 (모바일 원활, 큼직한 가독성 확보) -->
+            <div class="flex flex-col items-center gap-4">
+                <a href="javascript:void(0);" onclick="openModal()" class="inline-flex items-center justify-center w-full sm:w-auto px-12 py-5 bg-blue-600 hover:bg-blue-500 text-white text-xl font-bold rounded-2xl shadow-xl shadow-blue-500/10 hover:shadow-2xl hover:shadow-blue-500/20 hover:scale-105 transition-all duration-300">
+                    ✉️ 공식 문의/제보하기
+                </a>
+                <span class="text-sm text-blue-300/80">평일 09:00 - 18:00 (점심시간 12:00 - 13:00)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 인터랙티브 모달 팝업 (얼럿 대신 아름다운 UI 모달 구현) -->
+    <div id="contactModal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity duration-300">
+        <div class="bg-white rounded-3xl p-8 max-w-lg w-full shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300">
+            <div class="flex justify-between items-start mb-6">
+                <h3 class="text-2xl font-black text-slate-900">문의 사항 접수</h3>
+                <button onclick="closeModal()" class="text-slate-400 hover:text-slate-600 text-3xl font-light">&times;</button>
+            </div>
+            <form onsubmit="handleSubmit(event)" class="space-y-5">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">이름 / 소속 학과(부서)</label>
+                    <input type="text" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all" placeholder="홍길동 / 홍보학과">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">연락처</label>
+                    <input type="tel" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all" placeholder="010-1234-5678">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">문의/제보 내용</label>
+                    <textarea rows="4" required class="w-full px-4 py-3 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-all" placeholder="협조 요청 또는 보도 제보 내용을 간단히 적어주세요."></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-lg transition-all">접수 신청 완료</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 하단 푸터 -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 text-slate-400 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-left">
+                <p class="font-bold text-white text-base mb-2">대외협력처 소통홍보팀</p>
+                <p class="font-light text-slate-400">주소: 서울시 행정구 대학로 123 본관 2층 201호</p>
+                <p class="font-light text-slate-400">이메일: communication@university.ac.kr</p>
+            </div>
+            <p class="text-xs text-slate-500 font-light">&copy; 2026 University Communication Dept. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 모달 제어용 간단한 자바스크립트 -->
+    <script>
+        function openModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            // 아름다운 모달 내 간이 알림 메시지 노출용 구조
+            const modalContainer = document.querySelector('#contactModal > div');
+            const originalContent = modalContainer.innerHTML;
+            
+            modalContainer.innerHTML = `
+                <div class="text-center py-12">
+                    <div class="w-20 h-20 bg-green-50 text-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-900 mb-3">접수 완료!</h3>
+                    <p class="text-slate-600 mb-8">소중한 소통 제보를 성공적으로 접수했습니다.<br>담당자가 검토 후 빠른 시일 내에 연락드리겠습니다.</p>
+                    <button onclick="restoreAndClose()" class="px-6 py-2.5 bg-slate-900 text-white font-semibold rounded-xl">닫기</button>
+                </div>
+            `;
+
+            window.restoreAndClose = function() {
+                modalContainer.innerHTML = originalContent;
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
